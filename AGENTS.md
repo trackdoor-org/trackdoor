@@ -1,6 +1,10 @@
 # Trackdoor
 
-Desktop GPX editor in Rust with egui and MapLibre. One binary crate, no CI.
+Desktop GPX editor in Rust with egui and MapLibre. One binary crate.
+
+CI (`.github/workflows/ci.yml`) builds and tests on Linux, macOS and Windows with
+Clippy warnings as errors. It never opens the app, so a pass says nothing about
+whether the map draws.
 
 ## Checks
 
@@ -49,8 +53,3 @@ implement `eframe::App::raw_input_hook` to inject events and use
 - This opens a window on the user's desktop. Use files in `/tmp/opencode`, since
   `Ctrl+S` overwrites the opened file.
 - Remove the hook before committing.
-
-## Git
-
-`rust` was started fresh from the initial commit. `main`, `winit`, `slint`,
-`c++` and the stashes are earlier experiments: don't merge from or delete them.
